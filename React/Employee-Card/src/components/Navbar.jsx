@@ -1,0 +1,33 @@
+import React from 'react'
+import { useNavigate } from 'react-router-dom'
+
+
+const Navbar = () => {
+    const navigate = useNavigate()
+
+
+  return (
+    <div className='h-12 w-full bg-red-200 flex justify-between px-10 items-center '>
+        <h1 className='font-bold text-xl'>Logo</h1>
+        <div className="btns flex gap-8">
+            <button
+            onClick={()=>{
+                navigate("/")
+            }}
+            className='cursor-pointer'>Home</button>
+            <button
+              onClick={()=>{
+                navigate("/about")
+            }}
+            >About</button>
+            <button
+              onClick={()=>{
+                navigate("/card")
+            }}
+            >Card</button>
+        </div>
+    </div>
+  )
+}
+
+export default Navbar
